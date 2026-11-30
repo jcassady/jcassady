@@ -1,6 +1,6 @@
 # Hi, I'm Jordan
 
-**iOS Engineer & Lead QA · Co-founder, Intelligent Objects · Paris, ON, Canada**
+**iOS Engineer & Lead QA · Co-founder, Intelligent Objects · Greater Toronto Area, Canada**
 
 I build and test AI apps with coding agents, and I own the call on what the generated code and tests actually prove.
 
